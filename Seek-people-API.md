@@ -15,7 +15,7 @@
 | `seenByCount` | Searches for person's background reports by others |
 | `exposingSitesCount` | Count for sites exposing personal info  |
 
-Default set of fields: `pid`, `cid`, `firstName`, `lastName`, `location`, `score`
+Default set of fields: `pid`, `cid`, `firstName`, `lastName`, `score`
 
 
 

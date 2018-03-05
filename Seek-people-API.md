@@ -3,7 +3,7 @@
 
 | Field name | Description |
 |---|---|
-| `id` | person's identifier |
+| `pid` and `cid` | person's identifiers |
 | `firstName` | First name |
 | `lastName` | Last name |
 | `age` | Person's age |
@@ -15,7 +15,7 @@
 | `seenByCount` | Searches for person's background reports by others |
 | `exposingSitesCount` | Count for sites exposing personal info  |
 
-Default set of fields: `id`, `firstName`, `lastName`, `location`, `score`
+Default set of fields: `pid`, `cid`, `firstName`, `lastName`, `location`, `score`
 
 
 

@@ -6,6 +6,7 @@
 | `id` | person's identifier |
 | `firstName` | First name |
 | `lastName` | Last name |
+| `age` | Person's age |
 | `location` | 'City, state' Location |
 | `zip` | ZIP for location |
 | `score` | Reputation score |

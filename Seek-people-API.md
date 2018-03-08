@@ -29,9 +29,9 @@ Only first name and last name are required. Age, location, email and phone are u
 | `location` | last known location: "city, state" combination or ZIP code) |
 | `email` | email address |
 | `phone` | 10 digits phone numbers (no dashes) |
-| `pid` | provider's account identifier for a person who is performing search (_searcher_) |
-| `spid` | provider's account identifier for a person who have been searched (_searchee_) |
-| `fields` | list of fieds |
+| `pid` | optional provider's account identifier for a person who is performing search (_searcher_). Echoed back to client in response. |
+| `spid` | optional provider's account identifier for a person who have been searched (_searchee_). Echoed back to client in response. |
+| `fields` | list of requested fields in seek result |
 
 # Fields 
 ***
@@ -40,7 +40,7 @@ When you query a seek endpoint it will return a default set of fields: `pid`, `c
 
 | Field name | Description |
 |---|---|
-| `cid` and `pid` | internal person's identifiers. `cid` is always returned;  `pid` is optional |
+| `cid` and `uid` | internal person's identifiers. `cid` is always returned;  `uid` is optional |
 | `firstName` | First name |
 | `lastName` | Last name |
 | `fullName` | Person's full name |

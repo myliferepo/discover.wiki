@@ -45,6 +45,8 @@ When you query a seek endpoint it will return a default set of fields: `pid`, `c
 | `lastName` | Last name |
 | `fullName` | Person's full name |
 | `age` | Person's age |
+| `birthday` | Person's birthday (if available). Formats: `YYYY`, `MM/YYYY` or ``MM/DD/YYYY` |
+| `thumbnail` | Thumbnail photo URL |
 | `location` | 'City, state' Location |
 | `zip` | ZIP for location |
 | `score` | Reputation score |

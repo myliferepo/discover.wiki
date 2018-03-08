@@ -29,8 +29,8 @@ Only first name and last name are required. Age, location, email and phone are u
 | `location` | last known location: "city, state" combination or ZIP code) |
 | `email` | email address |
 | `phone` | 10 digits phone numbers (no dashes) |
-| `pid` | optional provider's account identifier for a person who is performing search (_searcher_). Echoed back to client in response. |
-| `spid` | optional provider's account identifier for a person who have been searched (_searchee_). Echoed back to client in response. |
+| `pid` | optional partners's account identifier for a person who is performing search (_searcher_). Echoed back to client in response. |
+| `spid` | optional partners's account identifier for a person who have been searched (_searchee_). Echoed back to client in response. |
 | `fields` | list of requested fields in seek result |
 
 # Fields 

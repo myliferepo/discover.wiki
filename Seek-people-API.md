@@ -54,7 +54,59 @@ When you query a seek endpoint it will return a default set of fields: `pid`, `c
 
 # Search result data structure
 ***
-The response contains the list of persons formatted using JSON:
+The response contains the list of persons formatted using JSON.
+
+Request:
+````
+https://papi.mylife.com/pdiscover.v1/psk/seek/person?fields=firstName,lastName,fullName,age,location,zip,score,negativeEntriesCount,seenByCount,exposingSitesCount&firstName=jeffrey&lastName=tinsley&age=44&access_token=49021e26-44db-43cd-a6ba-7b33e313f217
+````
+
+Response:
+````
+{
+   "data":[
+      {
+         "cid":"IJQXsu96qBurSlxuWPbsZde2G1UthiBn",
+         "fullName":"Jeffrey S Tinsley",
+         "firstName":"Jeffrey",
+         "lastName":"Tinsley",
+         "age":44,
+         "location":"Goshen, IN",
+         "zip":"46526",
+         "score":"4.50",
+         "negativeEntriesCount":0,
+         "seenByCount":8,
+         "exposingSitesCount":4
+      },
+      {
+         "cid":"jtcSld4hfGFOp5kX6N3IzwwqrbGpOJiE",
+         "fullName":"Jeffrey Scott Tinsley",
+         "firstName":"Jeffrey",
+         "lastName":"Tinsley",
+         "age":49,
+         "location":"Westernport, MD",
+         "zip":"21562",
+         "score":"2.38",
+         "negativeEntriesCount":2,
+         "seenByCount":5,
+         "exposingSitesCount":4
+      },
+      {
+         "cid":"UlSu2Ci2zA6zPSVrJN87BaWP+XnrB+xt",
+         "fullName":"Jeffrey Scott Tinsley",
+         "firstName":"Jeffrey",
+         "lastName":"Tinsley",
+         "age":48,
+         "location":"Panama City, FL",
+         "zip":"32409",
+         "score":"3.25",
+         "negativeEntriesCount":1,
+         "seenByCount":6,
+         "exposingSitesCount":4
+      }
+   ]
+}
+
 ````
 
 

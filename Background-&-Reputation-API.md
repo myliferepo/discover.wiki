@@ -50,7 +50,7 @@ When you query a seek endpoint it will return a default set of fields: `pid`, `c
 | `location` | 'City, state' Location |
 | `zip` | ZIP for location |
 | `score` | Reputation score |
-| `negativeEntriesCount` | Potentially negative background report entities. |
+| `negativeEntries` | Potentially negative background report entities flags. Response will contain `negativeEntries` object with the following fields: boolean `hasBankruptcies`, boolean `hasCriminalCourtRecords`, boolean `hasCurrentIncarceration`, boolean `hasForeclosures`, boolean `hasJudgements` |
 | `seenByCount` | Searches for person's background reports performed by others. |
 | `exposingSitesCount` | Count for web sites exposing personal info. |
 

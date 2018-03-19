@@ -70,8 +70,8 @@ https://papi.mylife.com/pdiscover.v1/psk/seek/person?pid=A&spid=B&fields=firstNa
 
 Response:
 ````
-{
-   "criteria":{
+{  
+   "criteria":{  
       "firstName":"jeff",
       "lastName":"tinsley",
       "age":44,
@@ -79,10 +79,10 @@ Response:
       "pid":"A",
       "spid":"B"
    },
-   "data":[
-      {
-         "cid":"fcFgxV/pwZQrvCchbZHNZNU/nvGUGfJS",
-         "uid":"PLvHHn/9w1Qg3MDWv/kL7ERKOeJxT6J1",
+   "data":[  
+      {  
+         "cid":"wage82knoKug3G8eqfmETAQqk3l/vaav",
+         "uid":"MhuuVNTbw+EKZK4UOmFmLzt8h9NCWnp7",
          "fullName":"Jeffrey Tinsley",
          "firstName":"Jeffrey",
          "lastName":"Tinsley",
@@ -91,14 +91,16 @@ Response:
          "thumbnail":"http://photo.mylife.com/photos/052/764/226M.jpg",
          "location":"Los Angeles, CA",
          "zip":"90049",
-         "score":"3.77",
-         "negativeEntriesCount":2,
+         "score":"3.76",
+         "negativeEntries":{  
+            "hasCriminalCourtRecords":true,
+            "hasJudgements":true
+         },
          "seenByCount":9,
          "exposingSitesCount":58
       }
    ]
 }
-
 ````
 
 

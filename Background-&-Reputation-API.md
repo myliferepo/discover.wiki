@@ -65,7 +65,7 @@ The response contains the list of persons formatted using JSON.
 
 Requesting all available datapoints:
 ````
-https://papi.mylife.com/pdiscover.v1/psk/seek/person?pid=A&spid=B&fields=firstName,lastName,fullName,age,birthday,thumbnail,location,zip,score,negativeEntriesCount,seenByCount,exposingSitesCount&firstName=jeff&lastName=tinsley&age=44&location=los+angeles,+ca&access_token=49021e26-44db-43cd-a6ba-7b33e313f217
+https://papi.mylife.com/pdiscover.v1/psk/seek/person?pid=A&spid=B&fields=firstName,lastName,fullName,age,birthday,thumbnail,location,zip,score,negativeEntries,seenByCount,exposingSitesCount&firstName=jeff&lastName=tinsley&age=44&location=los+angeles,+ca&access_token=49021e26-44db-43cd-a6ba-7b33e313f217
 ````
 
 Response:

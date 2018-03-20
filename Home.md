@@ -4,7 +4,7 @@ To Add:
 
 * :white_check_mark: Break up LN Flag fields - Count (where available) for all categories
 * :white_check_mark: Marital Status (Relationship)
-* Political
+* :white_check_mark: Political
 * Number of Children
 * Income
 * Net Worth

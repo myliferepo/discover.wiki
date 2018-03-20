@@ -53,6 +53,7 @@ When you query a seek endpoint it will return a default set of fields: `pid`, `c
 | `negativeEntries` | Potentially negative background report entities flags. Response will contain `negativeEntries` object with the following fields: boolean `hasBankruptcies`, boolean `hasCriminalCourtRecords`, boolean `hasCurrentIncarceration`, boolean `hasForeclosures`, boolean `hasJudgements` |
 | `seenByCount` | Searches for person's background reports performed by others. |
 | `exposingSitesCount` | Count for web sites exposing personal info. |
+| `reviewCount` | Count of reviews. |
 
 # Search result data structure
 ***
@@ -97,7 +98,8 @@ Response:
             "hasJudgements":true
          },
          "seenByCount":9,
-         "exposingSitesCount":58
+         "exposingSitesCount":58,
+         "reviewCount":309
       }
    ]
 }

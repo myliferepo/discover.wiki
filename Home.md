@@ -9,7 +9,7 @@ To Add:
 * Income
 * Net Worth
 * Automobile - Year, Make and Model in one field
-* Review Count
+* :white_check_mark: Review Count
 * Ethnicity
 * Religion
 * Property Value

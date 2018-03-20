@@ -54,6 +54,7 @@ When you query a seek endpoint it will return a default set of fields: `pid`, `c
 | `seenByCount` | Searches for person's background reports performed by others. |
 | `exposingSitesCount` | Count for web sites exposing personal info. |
 | `reviewCount` | Count of reviews. |
+| `maritalStatus` | Marital status. |
 
 # Search result data structure
 ***

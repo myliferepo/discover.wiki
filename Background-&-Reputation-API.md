@@ -55,6 +55,7 @@ When you query a seek endpoint it will return a default set of fields: `pid`, `c
 | `exposingSitesCount` | Count for web sites exposing personal info. |
 | `reviewCount` | Count of reviews. |
 | `maritalStatus` | Marital status. |
+| `kids` | Kids information object: boolean `hasKids`, integer `numKids`|
 
 # Search result data structure
 ***

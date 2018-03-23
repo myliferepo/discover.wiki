@@ -43,19 +43,28 @@ When you query a seek endpoint it will return a default set of fields: `pid`, `c
 | `cid` and `uid` | internal person's identifiers. `cid` is always returned;  `uid` is optional |
 | `firstName` | First name |
 | `lastName` | Last name |
-| `fullName` | Person's full name |
+| `fullName` | Full name |
 | `age` | Person's age |
-| `birthday` | Person's birthday (if available). Formats: `YYYY`, `MM/YYYY` or `MM/DD/YYYY` |
-| `thumbnail` | Thumbnail photo URL |
+| `gender` | Person's gender |
 | `location` | 'City, state' Location |
 | `zip` | ZIP for location |
+| `birthday` | Person's birthday (if available). Formats: `YYYY`, `MM/YYYY` or `MM/DD/YYYY` |
+| `thumbnail` | Thumbnail photo URL |
 | `score` | Reputation score |
 | `negativeEntries` | Potentially negative background report entities flags. Response will contain `negativeEntries` object with the following fields: boolean `hasBankruptcies`, boolean `hasCriminalCourtRecords`, boolean `hasCurrentIncarceration`, boolean `hasForeclosures`, boolean `hasJudgements` |
 | `seenByCount` | Searches for person's background reports performed by others. |
 | `exposingSitesCount` | Count for web sites exposing personal info. |
 | `reviewCount` | Count of reviews. |
 | `maritalStatus` | Marital status. |
+| `politicalParty` | Political party affiliation. |
 | `kids` | Kids information object: boolean `hasKids`, integer `numKids`|
+| `incomeRange` | Income range. |
+| `netWorthRange` | Net worth range. |
+| `cars` | Strings array of cars owned by person (make, model, year). |
+| `ethnicity` | Ethnicity. |
+| `religion` | Religion. |
+| `propertyValue` | Home value. |
+
 
 # Search result data structure
 ***

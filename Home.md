@@ -6,7 +6,7 @@ To Add:
 * :white_check_mark: Marital Status (Relationship)
 * :white_check_mark: Political
 * :white_check_mark: Number of Children
-* Income
+* Income range
 * Net Worth
 * Automobile - Year, Make and Model in one field
 * :white_check_mark: Review Count

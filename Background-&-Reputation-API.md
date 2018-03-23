@@ -82,8 +82,8 @@ https://papi.mylife.com/pdiscover.v1/psk/seek/person?pid=A&spid=B&fields=firstNa
 
 Response:
 ````
-{  
-   "criteria":{  
+{
+   "criteria":{
       "firstName":"jeff",
       "lastName":"tinsley",
       "age":44,
@@ -91,10 +91,10 @@ Response:
       "pid":"A",
       "spid":"B"
    },
-   "data":[  
-      {  
-         "cid":"wage82knoKug3G8eqfmETAQqk3l/vaav",
-         "uid":"MhuuVNTbw+EKZK4UOmFmLzt8h9NCWnp7",
+   "data":[
+      {
+         "cid":"ZyNF+aVOktYQAym1h9gFn+/WV6R0pu/i",
+         "uid":"BkgEuGGZInDSaNFmFJ204qUSrD4MEfmj",
          "fullName":"Jeffrey Tinsley",
          "firstName":"Jeffrey",
          "lastName":"Tinsley",
@@ -104,17 +104,22 @@ Response:
          "location":"Los Angeles, CA",
          "zip":"90049",
          "score":"3.76",
-         "negativeEntries":{  
+         "negativeEntries":{
             "hasCriminalCourtRecords":true,
             "hasJudgements":true
          },
-         "kids":{  
+         "kids":{
             "hasKids":true,
             "numKids":3
          },
          "seenByCount":9,
          "exposingSitesCount":58,
-         "reviewCount":309
+         "incomeRange":"250K+",
+         "cars":[
+            "LAND ROVER Range Rover 2017"
+         ],
+         "religion":"Unitarian Universalist",
+         "propertyValue":"10000000"
       }
    ]
 }

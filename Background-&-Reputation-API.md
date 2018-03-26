@@ -1,21 +1,9 @@
 # Endpoints 
 ***
-## Sandbox environment
 ```
-https://papi-stage1.mylife.com/pdiscover.v1/psk/seek/person?[search request parameters]&access_token=[partner's access token]
-```
-## Production environment
-```
-https://papi.mylife.com/pdiscover.v1/psk/seek/person?[search request parameters]&access_token=[partner's access token]
+GET /pdiscover.v1/psk/seek/person?[search request parameters]&access_token=[partner's access token]
 ```
 All data transfers conform to **HTTP/1.1**, and all endpoints require **HTTPS**. 
-
-# Access token 
-***
-
-Access tokens allow your app to access the API. They allow us to identify your app and track API usage. Each time you access an endpoint, your request must include one.
-
-Demo access token: `49021e26-44db-43cd-a6ba-7b33e313f217`
 
 # Search request parameters 
 ***

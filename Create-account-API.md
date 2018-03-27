@@ -17,7 +17,7 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 | `lastName` |  |
 | `email` |  |
 | `password` |  |
-| `gender` |  |
+| `gender` | `m` - male, `f` - female, `u` - unknown |
 | `birhdayMonth` |  |
 | `birhdayDay` |  |
 | `birhdayYear` |  |

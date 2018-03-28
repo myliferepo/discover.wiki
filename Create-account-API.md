@@ -24,8 +24,8 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 | `postcode` | US or Canadian postal code.   |
 | `billingPlanId` | Billing plan identifier |
 | `creaditCardNumber` | Credit card number. Numbers only, no dashes or spaces. Only Visa, Mastercard, Discover and American Express are supported. |
-| `creaditCardExpirationMonth` |  |
-| `creaditCardExpirationYEar` |  |
+| `creditCardExpirationMonth` | Credit card expiration year in `MM` format |
+| `creditCardExpirationYear` | Credit card expiration year in `YYYY` format |
 | `creaditCardSecurityCode` | The CVV Number ("Card Verification Value") on  credit card or debit card is a 3 digit number on VISA, MasterCard and Discover branded credit and debit cards. On American Express branded credit or debit card it is a 4 digit numeric code. |
 
 
@@ -66,6 +66,14 @@ Create account result attributes:
 | `account.credit.card.number.not.supported` | Credit cart type is not supported. Only Visa, Mastercard, Discover and American Express are accepted. |
 | `account.credit.card.security.code.empty | Credit cart security code is empty. |
 | `account.credit.card.security.code` | Credit cart security code is invalid. |
+| `account.credit.card.security.code` | Credit cart security code is invalid. |
+| `account.credit.card.expiration.month.empty` | Credit cart expiration month is invalid. |
+| `account.credit.card.expiration.month.invalid` | Credit cart expiration month is invalid. |
+| `account.credit.card.expiration.year.empty` | Credit cart expiration year is invalid. |
+| `account.credit.card.expiration.year.invalid` | Credit cart expiration year is invalid. |
+| `account.credit.card.expired` | Credit cart is expired. |
+| `account.credit.card.expiration.invalid` | Credit cart expiration date is invalid. |
+
 
 
 

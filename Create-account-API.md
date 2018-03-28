@@ -55,7 +55,7 @@ Create account result attributes:
 | `account.dob.day.empty` | DOB day is empty |
 | `account.dob.day.invalid` | DOB day should be in 1-31 range |
 | `account.dob.year.empty` | DOB year is empty |
-| `account.dob.year.invalid` | DOB day should be in 1-31 range |
+| `account.dob.year.invalid` | DOB year is less than 1900 or greater than current year |
 | `account.age.invalid` | Calculated user's age is less than 18 |
 
 

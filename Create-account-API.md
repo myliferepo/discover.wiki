@@ -21,7 +21,7 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 | `birhdayMonth` |  |
 | `birhdayDay` |  |
 | `birhdayYear` |  |
-| `postcode` |  |
+| `postcode` | US or Canadian postal code.   |
 | `billingPlanId` | Billing plan identifier |
 | `creaditCardNumber` |  |
 | `creaditCardExpirationMonth` |  |
@@ -58,7 +58,7 @@ Create account result attributes:
 | `account.dob.year.invalid` | DOB year is less than 1900 or greater than current year |
 | `account.age.invalid` | Calculated user's age is less than 18 |
 | `account.postcode.empty` | Postal code is empty |
-| `account.postcode.invalid` | Postal code is invalid: neither 5 digits US ZIP code nor Canadian postal code (`A1A 1A1` format |
+| `account.postcode.invalid` | Postal code is invalid: neither `ZIP5` US ZIP code nor Canadian postal code (`A1A 1A1` format) |
 
 
 

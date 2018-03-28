@@ -23,7 +23,7 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 | `birhdayYear` |  |
 | `postcode` | US or Canadian postal code.   |
 | `billingPlanId` | Billing plan identifier |
-| `creaditCardNumber` |  |
+| `creaditCardNumber` | Credit card number. Numbers only, no dashes or spaces. Only Visa, Mastercard, Discover and American Express are supported. |
 | `creaditCardExpirationMonth` |  |
 | `creaditCardExpirationYEar` |  |
 | `creaditCardSecurityCode` |  |
@@ -43,24 +43,31 @@ Create account result attributes:
 ## Error codes
 | Name | Description |
 |---|---|
-| `account.first.name.empty` |  |
-| `account.last.name.empty` |  |
-| `account.gender.empty` |  |
+| `account.first.name.empty` | First name is empty. |
+| `account.last.name.empty` | Last name is empty. |
+| `account.gender.empty` | Gender is empty. |
 | `account.email.empty` | Email address is empty |
-| `account.email.invalid` |  Email address format is invalid |
-| `account.password.empty` | Password is empty |
+| `account.email.invalid` |  Email address format is invalid. |
+| `account.password.empty` | Password is empty. |
 | `account.password.too.short` | Password is too short. Minimum size is 5 symbols. |
-| `account.dob.month.empty` | DOB month is empty |
-| `account.dob.month.invalid` | DOB month should be in 1-12 range |
-| `account.dob.day.empty` | DOB day is empty |
-| `account.dob.day.invalid` | DOB day should be in 1-31 range |
-| `account.dob.year.empty` | DOB year is empty |
-| `account.dob.year.invalid` | DOB year is less than 1900 or greater than current year |
-| `account.age.invalid` | Calculated user's age is less than 18 |
-| `account.postcode.empty` | Postal code is empty |
-| `account.postcode.invalid` | Postal code is invalid: neither `ZIP5` US ZIP code nor Canadian postal code (`A1A 1A1` format) |
-| `account.billing.plan.id.empty` | Billing plan id is empty |
-| `account.billing.plan.id.invalid` | Billing plan id is invalid |
+| `account.dob.month.empty` | DOB month is empty. |
+| `account.dob.month.invalid` | DOB month should be in 1-12 range. |
+| `account.dob.day.empty` | DOB day is empty. |
+| `account.dob.day.invalid` | DOB day should be in 1-31 range. |
+| `account.dob.year.empty` | DOB year is empty. |
+| `account.dob.year.invalid` | DOB year is less than 1900 or greater than current year. |
+| `account.age.invalid` | Calculated user's age is less than 18. |
+| `account.postcode.empty` | Postal code is empty. |
+| `account.postcode.invalid` | Postal code is invalid: neither `ZIP5` US ZIP code nor Canadian postal code (`A1A 1A1` format. |
+| `account.billing.plan.id.empty` | Billing plan id is empty.|
+| `account.billing.plan.id.invalid` | Billing plan id is invalid. |
+| `account.credit.card.number..empty` | Credit cart number is empty. |
+| `account.credit.card.number.invalid` | Credit cart number is invalid. |
+| `account.credit.card.number.not.supported` | Credit cart type is not supported. Only Visa, Mastercard, Discover and American Express are accepted. |
+
+
+
+
 
 
 

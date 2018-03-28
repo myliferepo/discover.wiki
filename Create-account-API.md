@@ -60,7 +60,7 @@ Create account result attributes:
 | `account.postcode.empty` | Postal code is empty |
 | `account.postcode.invalid` | Postal code is invalid: neither `ZIP5` US ZIP code nor Canadian postal code (`A1A 1A1` format) |
 | `account.billing.plan.id.empty` | Billing plan id is empty |
-| `account.billing.plan.id.invalid` | Billing plan id is empty |
+| `account.billing.plan.id.invalid` | Billing plan id is invalid |
 
 
 

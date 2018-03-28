@@ -48,4 +48,8 @@ Create account result attributes:
 | `account.gender.empty` |  |
 | `account.email.empty` | Email address is empty |
 | `account.email.invalid` |  Email address format is invalid |
+| `account.password.empty` | Password is empty |
+| `account.password.too.short` | Password is too short. Minimum size is 5 symbols. |
+
+
 

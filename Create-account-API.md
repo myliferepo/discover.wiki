@@ -57,6 +57,9 @@ Create account result attributes:
 | `account.dob.year.empty` | DOB year is empty |
 | `account.dob.year.invalid` | DOB year is less than 1900 or greater than current year |
 | `account.age.invalid` | Calculated user's age is less than 18 |
+| `account.postcode.empty` | Postal code is empty |
+| `account.postcode.invalid` | Postal code is invalid: neither 5 digits US ZIP code nor Canadian postal code (`A1A 1A1` format |
+
 
 
 

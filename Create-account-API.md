@@ -50,6 +50,15 @@ Create account result attributes:
 | `account.email.invalid` |  Email address format is invalid |
 | `account.password.empty` | Password is empty |
 | `account.password.too.short` | Password is too short. Minimum size is 5 symbols. |
+| `account.dob.month.empty` | DOB month is empty |
+| `account.dob.month.invalid` | DOB month should be in 1-12 range |
+| `account.dob.day.empty` | DOB day is empty |
+| `account.dob.day.invalid` | DOB day should be in 1-31 range |
+| `account.dob.year.empty` | DOB year is empty |
+| `account.dob.year.invalid` | DOB day should be in 1-31 range |
+| `account.age.invalid` | Calculated user's age is less than 18 |
+
+
 
 
 

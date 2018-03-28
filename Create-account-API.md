@@ -26,7 +26,7 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 | `creaditCardNumber` | Credit card number. Numbers only, no dashes or spaces. Only Visa, Mastercard, Discover and American Express are supported. |
 | `creaditCardExpirationMonth` |  |
 | `creaditCardExpirationYEar` |  |
-| `creaditCardSecurityCode` | The CVV Number ("Card Verification Value") on  credit card or debit card is a 3 digit number on VISA, MasterCar® and Discover branded credit and debit cards. On American Express branded credit or debit card it is a 4 digit numeric code. |
+| `creaditCardSecurityCode` | The CVV Number ("Card Verification Value") on  credit card or debit card is a 3 digit number on VISA, MasterCard and Discover branded credit and debit cards. On American Express branded credit or debit card it is a 4 digit numeric code. |
 
 
 # Response

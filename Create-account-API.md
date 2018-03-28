@@ -64,7 +64,8 @@ Create account result attributes:
 | `account.credit.card.number..empty` | Credit cart number is empty. |
 | `account.credit.card.number.invalid` | Credit cart number is invalid. |
 | `account.credit.card.number.not.supported` | Credit cart type is not supported. Only Visa, Mastercard, Discover and American Express are accepted. |
-
+| `account.credit.card.security.code.empty | Credit cart security code is empty. |
+| `account.credit.card.security.code` | Credit cart security code is invalid. |
 
 
 

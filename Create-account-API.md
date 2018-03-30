@@ -20,7 +20,7 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 | `birhdayDay` | birthday day: in 01-31 range |
 | `birhdayYear` | birthday year: | |
 | `postcode` | US or Canadian postal code.   |
-| `billingPlanId` | Billing plan identifier selected by user from [Payment Plan API](url) |
+| `billingPlanId` | Billing plan identifier selected by user from [Product pricing API](Product-pricing-API) |
 | `creaditCardNumber` | Credit card number. Numbers only, no dashes or spaces. Only Visa, Mastercard, Discover and American Express are supported. |
 | `creditCardExpirationMonth` | Credit card expiration year in `MM` format |
 | `creditCardExpirationYear` | Credit card expiration year in `YYYY` format |

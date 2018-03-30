@@ -38,8 +38,35 @@ Create account result attributes:
 
 | Name | Description |
 |---|---|
+| `requestId` | Request id (for tracking) |
 | `success` | Boolean success flag |
 | `errors` | Array of error codes if account creation request was failed |
+| `created` | Success flag for account creation. If `true`, account has been created and `uid` field is set. |
+| `uid` | New account user id |
+| `subscribed` | Success flag for account subscription. If `true`, credit card transaction was charged and subscription created. `sid`, `paymentRef` and `paidAmount` fields are set. |
+| `sid` | New account subscription id |
+| `paymentRef` | Payment reference for credit card charge |
+| `paidAmount` | Amount for credit card charge |
+
+
+
+
+
+
+
+Create account response example:
+````
+{  
+   "requestId":"99bbefdb-c05b-4aea-ae6e-50bc922a0a25",
+   "success":true,
+   "created":true,
+   "uid":2008362209,
+   "subscribed":true,
+   "sid":607529019,
+   "paymentRef":"demo.4050435770",
+   "paidAmount":17.95
+}
+````
 
 ## Error codes
 | Name | Description |

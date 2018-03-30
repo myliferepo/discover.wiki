@@ -1,5 +1,3 @@
-# WIP!
-
 # Endpoints 
 ***
 ## Create paid account request
@@ -13,16 +11,16 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 ***
 | Name | Description |
 |---|---|
-| `firstName` |  |
-| `lastName` |  |
-| `email` |  |
-| `password` |  |
+| `firstName` | First name |
+| `lastName` | Last name |
+| `email` | email for the new account |
+| `password` | password for the new account |
 | `gender` | `m` - male, `f` - female, `u` - unknown |
-| `birhdayMonth` |  |
-| `birhdayDay` |  |
-| `birhdayYear` |  |
+| `birhdayMonth` | birthday month: in 01-12 range |
+| `birhdayDay` | birthday day: in 01-31 range |
+| `birhdayYear` | birthday year: | |
 | `postcode` | US or Canadian postal code.   |
-| `billingPlanId` | Billing plan identifier |
+| `billingPlanId` | Billing plan identifier selected by user from [Payment Plan API](url) |
 | `creaditCardNumber` | Credit card number. Numbers only, no dashes or spaces. Only Visa, Mastercard, Discover and American Express are supported. |
 | `creditCardExpirationMonth` | Credit card expiration year in `MM` format |
 | `creditCardExpirationYear` | Credit card expiration year in `YYYY` format |
@@ -86,7 +84,7 @@ Create account response example:
 | `account.dob.year.invalid` | DOB year is less than 1900 or greater than current year. |
 | `account.age.invalid` | Calculated user's age is less than 18. |
 | `account.postcode.empty` | Postal code is empty. |
-| `account.postcode.invalid` | Postal code is invalid: neither `ZIP5` US ZIP code nor Canadian postal code (`A1A 1A1` format. |
+| `account.postcode.invalid` | Postal code is invalid: neither `ZIP5` US ZIP code nor Canadian postal code (`A1A 1A1` format). |
 | `account.billing.plan.id.empty` | Billing plan id is empty.|
 | `account.billing.plan.id.invalid` | Billing plan id is invalid. |
 | `account.credit.card.number..empty` | Credit cart number is empty. |

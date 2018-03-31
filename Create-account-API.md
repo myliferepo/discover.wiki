@@ -82,12 +82,13 @@ Create account response example:
 | `account.dob.day.invalid` | DOB day should be in 1-31 range. |
 | `account.dob.year.empty` | DOB year is empty. |
 | `account.dob.year.invalid` | DOB year is less than 1900 or greater than current year. |
-| `account.age.invalid` | Calculated user's age is less than 18. |
+| `account.dob.date.invalid` | DOB date is invalid; i.e. `1991-06-31` |
+| `account.age.unacceptable` | Calculated user's age is less than 18. |
 | `account.postcode.empty` | Postal code is empty. |
 | `account.postcode.invalid` | Postal code is invalid: neither `ZIP5` US ZIP code nor Canadian postal code (`A1A 1A1` format). |
 | `account.billing.plan.id.empty` | Billing plan id is empty.|
 | `account.billing.plan.id.invalid` | Billing plan id is invalid. |
-| `account.credit.card.number..empty` | Credit cart number is empty. |
+| `account.credit.card.number.empty` | Credit cart number is empty. |
 | `account.credit.card.number.invalid` | Credit cart number is invalid. |
 | `account.credit.card.number.not.supported` | Credit cart type is not supported. Only Visa, Mastercard, Discover and American Express are accepted. |
 | `account.credit.card.security.code.empty | Credit cart security code is empty. |

@@ -102,6 +102,17 @@ Create account response example:
 | `account.uid.invalid` | Incorrect value was passed for `uid` parameter.  |
 
 
+## Response stats codes
+
+| Name | Description |
+|---|---|
+| `201` | Account created and credit card charged successfully. |
+| `400` | Invalid request parameter(s). |
+| `402` | Credit card charge failure.  |
+| `200` | Credit card charged successfully. |
+
+
+
 
 
 

@@ -92,12 +92,11 @@ Create account response example:
 | `account.credit.card.number.empty` | Credit cart number is empty. |
 | `account.credit.card.number.invalid` | Credit cart number is invalid. |
 | `account.credit.card.number.not.supported` | Credit cart type is not supported. Only Visa, Mastercard, Discover and American Express are accepted. |
-| `account.credit.card.security.code.empty | Credit cart security code is empty. |
-| `account.credit.card.security.code` | Credit cart security code is invalid. |
-| `account.credit.card.security.code` | Credit cart security code is invalid. |
-| `account.credit.card.expiration.month.empty` | Credit cart expiration month is invalid. |
+| `account.credit.card.security.code.empty` | Credit cart security code is empty. |
+| `account.credit.card.security.code.invalid` | Credit cart security code is invalid. |
+| `account.credit.card.expiration.month.empty` | Credit cart expiration month is empty. |
 | `account.credit.card.expiration.month.invalid` | Credit cart expiration month is invalid. |
-| `account.credit.card.expiration.year.empty` | Credit cart expiration year is invalid. |
+| `account.credit.card.expiration.year.empty` | Credit cart expiration year is empty. |
 | `account.credit.card.expiration.year.invalid` | Credit cart expiration year is invalid. |
 | `account.credit.card.expired` | Credit cart is expired. |
 | `account.credit.card.expiration.invalid` | Credit cart expiration date is invalid. |

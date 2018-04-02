@@ -25,7 +25,7 @@ Billing plan attributes:
 
 Requesting example:
 ````
-https://papi.mylife.com/pdiscover.v1/psk/price/90210?access_token=49021e26-44db-43cd-a6ba-7b33e313f217
+https://papi.mylife.com/pdiscover.v1/psk/product/price/90210?access_token=49021e26-44db-43cd-a6ba-7b33e313f217
 ````
 
 Response:

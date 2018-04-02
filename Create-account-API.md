@@ -26,6 +26,7 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 | `creditCardExpirationYear` | Credit card expiration year in `YYYY` format |
 | `creaditCardSecurityCode` | The CVV Number ("Card Verification Value") on  credit card or debit card is a 3 digit number on VISA, MasterCard and Discover branded credit and debit cards. On American Express branded credit or debit card it is a 4 digit numeric code. |
 | `dryRun` | Optional boolean flag. If `dryRun=true` is passed in the request, a new account won't be created. However all input parameters will be validated. |
+| `uid` | Optional account id. If user account was created but subscription failed (`created=true` and `subscribed=false`) due invalid credit card data, the next request with updated billing info should pass this `uid` back to API endpoint. |
 
 
 # Response

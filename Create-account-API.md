@@ -47,8 +47,7 @@ Create account result attributes:
 | `paymentRef` | Payment reference for credit card charge |
 | `paidAmount` | Amount for credit card charge |
 
-
-
+If response status contains `created=true` and `subscribed=false` flags, it indicates that account has been created, but credit card payment has failed. The status response will have newly created user account id as `uid`. Please re-submit request with updated credit card information and add `uid` from the last status to the new request.
 
 
 
@@ -59,7 +58,7 @@ Create account response example:
    "requestId":"99bbefdb-c05b-4aea-ae6e-50bc922a0a25",
    "success":true,
    "created":true,
-   "uid":2008362209,
+   "uid":"ABC",
    "subscribed":true,
    "sid":607529019,
    "paymentRef":"demo.4050435770",

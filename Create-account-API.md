@@ -16,9 +16,9 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 | `email` | email for the new account |
 | `password` | password for the new account |
 | `gender` | `m` - male, `f` - female, `u` - unknown |
-| `birhdayMonth` | birthday month: in 01-12 range |
-| `birhdayDay` | birthday day: in 01-31 range |
-| `birhdayYear` | birthday year: in YYYY format | |
+| `birthdayMonth` | birthday month: in 01-12 range |
+| `birthdayDay` | birthday day: in 01-31 range |
+| `birthdayYear` | birthday year: in YYYY format | |
 | `postcode` | 5 digit US zip code   |
 | `billingPlanId` | Billing plan identifier selected by user from [Product pricing API](Product-pricing-API) |
 | `creditCardNumber` | Credit card number. Numbers only, no dashes or spaces. Only Visa, Mastercard, Discover and American Express are supported. |

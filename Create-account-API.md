@@ -21,10 +21,10 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 | `birhdayYear` | birthday year: | |
 | `postcode` | US or Canadian postal code.   |
 | `billingPlanId` | Billing plan identifier selected by user from [Product pricing API](Product-pricing-API) |
-| `creaditCardNumber` | Credit card number. Numbers only, no dashes or spaces. Only Visa, Mastercard, Discover and American Express are supported. |
+| `creditCardNumber` | Credit card number. Numbers only, no dashes or spaces. Only Visa, Mastercard, Discover and American Express are supported. |
 | `creditCardExpirationMonth` | Credit card expiration year in `MM` format |
 | `creditCardExpirationYear` | Credit card expiration year in `YYYY` format |
-| `creaditCardSecurityCode` | The CVV Number ("Card Verification Value") on  credit card or debit card is a 3 digit number on VISA, MasterCard and Discover branded credit and debit cards. On American Express branded credit or debit card it is a 4 digit numeric code. |
+| `creditCardSecurityCode` | The CVV Number ("Card Verification Value") on  credit card or debit card is a 3 digit number on VISA, MasterCard and Discover branded credit and debit cards. On American Express branded credit or debit card it is a 4 digit numeric code. |
 | `dryRun` | Optional boolean flag. If `dryRun=true` is passed in the request, a new account won't be created. However all input parameters will be validated. |
 | `uid` | Optional account id. If user account was created but subscription failed (`created=true` and `subscribed=false`) due invalid credit card data, the next request with updated billing info should pass `uid` back to API endpoint. |
 | `autoRenew` | Optional boolean flag for control subscription auto-renewal at the end of subscription period. Default is `autoRenew=true`. |

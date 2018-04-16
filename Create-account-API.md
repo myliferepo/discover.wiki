@@ -90,8 +90,8 @@ Create account response example:
 | `account.postcode.invalid` | Postal code is invalid: neither `ZIP5` US ZIP code nor Canadian postal code (`A1A 1A1` format). |
 | `account.billing.plan.id.empty` | Billing plan id is empty.|
 | `account.billing.plan.id.invalid` | Billing plan id is invalid. |
-| `account.credit.card.number.empty` | Credit cart number is empty. |
-| `account.credit.card.number.invalid` | Credit cart number is invalid. |
+| `account.credit.card.number.empty` | Credit card number is empty. |
+| `account.credit.card.number.invalid` | Credit card number is invalid. |
 | `account.credit.card.number.not.supported` | Credit cart type is not supported. Only Visa, Mastercard, Discover and American Express are accepted. |
 | `account.credit.card.security.code.empty` | Credit card security code is empty. |
 | `account.credit.card.security.code.invalid` | Credit card security code is invalid. |

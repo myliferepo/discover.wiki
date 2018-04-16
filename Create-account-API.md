@@ -18,8 +18,8 @@ Parameters are passed in request body in `application/x-www-form-urlencoded` for
 | `gender` | `m` - male, `f` - female, `u` - unknown |
 | `birhdayMonth` | birthday month: in 01-12 range |
 | `birhdayDay` | birthday day: in 01-31 range |
-| `birhdayYear` | birthday year: | |
-| `postcode` | US or Canadian postal code.   |
+| `birhdayYear` | birthday year: in YYYY format | |
+| `postcode` | 5 digit US zip code   |
 | `billingPlanId` | Billing plan identifier selected by user from [Product pricing API](Product-pricing-API) |
 | `creditCardNumber` | Credit card number. Numbers only, no dashes or spaces. Only Visa, Mastercard, Discover and American Express are supported. |
 | `creditCardExpirationMonth` | Credit card expiration year in `MM` format |

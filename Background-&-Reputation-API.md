@@ -1,8 +1,5 @@
 # About This Service
-***
-```
 Only MyLife provides a platform allowing developers to verify their identities & profiles, enhance customer experiences by showing additional publicly-available background details, search inquiries and more, plus provide access to Background Management & Reputation services to drive more revenue.
-```
 
 # Endpoints 
 ***

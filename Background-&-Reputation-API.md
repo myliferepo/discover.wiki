@@ -1,5 +1,5 @@
 # About This Service
-```
+***
 Only MyLife provides a platform allowing developers to verify their identities & profiles, enhance customer experiences by showing additional publicly-available background details, search inquiries and more, plus provide access to Background Management & Reputation services to drive more revenue.
 ```
 
@@ -12,7 +12,7 @@ All data transfers conform to **HTTP/1.1**, and all endpoints require **HTTPS**.
 
 # Search request parameters 
 ***
-Only first name and last name are required. Age, location, email and phone are used to refine search results. Provider's account identifiers are uses for tracking purposes.
+Only first name and last name are required. Age, location, email and phone are suggested to refine search results. Provider's account identifiers are uses for tracking purposes.
 
 | Name | Description |
 |---|---|

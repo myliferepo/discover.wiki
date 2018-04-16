@@ -99,8 +99,8 @@ Create account response example:
 | `account.credit.card.expiration.month.invalid` | Credit card expiration month is invalid. |
 | `account.credit.card.expiration.year.empty` | Credit card expiration year is empty. |
 | `account.credit.card.expiration.year.invalid` | Credit card expiration year is invalid. |
-| `account.credit.card.expired` | Credit cart is expired. |
-| `account.credit.card.expiration.invalid` | Credit cart expiration date is invalid. |
+| `account.credit.card.expired` | Credit card is expired. |
+| `account.credit.card.expiration.invalid` | Credit card expiration date is invalid. |
 | `account.uid.invalid` | Incorrect value was passed for `uid` parameter.  |
 
 

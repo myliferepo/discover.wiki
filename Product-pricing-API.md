@@ -5,6 +5,13 @@ GET /psk/product/price/{zip code}?access_token=[partner's access token]
 ```
 All data transfers conform to **HTTP/1.1**, and all endpoints require **HTTPS**. 
 
+## JSONP support
+If request contains `callback=[function_name]` parameter, the response will be wrapped into JSONP function call: `function_name(data structure)`.
+
+```
+GET /psk/product/price/{zip code}?access_token=[partner's access token]&callback=[callback function name]
+```
+
 # Pricing request parameters 
 ***
 Only ZIP code is required for pricing API. 

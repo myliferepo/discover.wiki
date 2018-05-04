@@ -80,44 +80,55 @@ https://papi.mylife.com/pdiscover.v1/psk/seek/person?pid=A&spid=B&fields=firstNa
 
 Response:
 ````
-{
-   "criteria":{
+ormatted JSON Data
+{  
+   "criteria":{  
       "firstName":"jeff",
       "lastName":"tinsley",
       "age":44,
       "location":"los angeles, ca",
+      "zip":null,
+      "email":null,
+      "phone":null,
       "pid":"A",
       "spid":"B"
    },
-   "data":[
-      {
-         "cid":"ZyNF+aVOktYQAym1h9gFn+/WV6R0pu/i",
-         "uid":"BkgEuGGZInDSaNFmFJ204qUSrD4MEfmj",
+   "data":[  
+      {  
+         "cid":"UEShw99htXWDJfbxQjvSjX/cQAPm6H1Z",
+         "uid":"kvLTn6TLmMPjCvRGsVp+UgiLyyiTabj2",
          "fullName":"Jeffrey Tinsley",
          "firstName":"Jeffrey",
          "lastName":"Tinsley",
+         "gender":null,
          "age":44,
          "birthday":"11/28/1973",
          "thumbnail":"http://photo.mylife.com/photos/052/764/226M.jpg",
          "location":"Los Angeles, CA",
          "zip":"90049",
-         "score":"3.76",
-         "negativeEntries":{
+         "score":"3.81",
+         "negativeEntries":{  
+            "hasBankruptcies":null,
             "hasCriminalCourtRecords":true,
+            "hasCurrentIncarceration":null,
+            "hasForeclosures":null,
             "hasJudgements":true
          },
-         "kids":{
+         "kids":{  
             "hasKids":true,
             "numKids":3
          },
          "seenByCount":9,
-         "exposingSitesCount":58,
-         "incomeRange":"250K+",
-         "cars":[
-            "LAND ROVER Range Rover 2017"
-         ],
-         "religion":"Unitarian Universalist",
-         "propertyValue":"10000000"
+         "exposingSitesCount":61,
+         "reviewCount":133,
+         "maritalStatus":null,
+         "politicalParty":null,
+         "incomeRange":null,
+         "netWorthRange":null,
+         "cars":null,
+         "ethnicity":null,
+         "religion":null,
+         "propertyValue":null
       }
    ]
 }

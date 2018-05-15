@@ -1,7 +1,9 @@
 # About This Service
 Only MyLife provides a platform allowing developers to verify their identities & profiles, enhance customer experiences by showing additional publicly-available background details, search inquiries and more, plus provide access to Background Management & Reputation services to drive more revenue.
 
-# Endpoints 
+# Endpoints
+## Multi-match
+Returns multiple persons matching search criteria. 
 ***
 ```
 GET /pdiscover.v1/psk/seek/person?[search request parameters]&access_token=[partner's access token]
@@ -133,6 +135,14 @@ ormatted JSON Data
    ]
 }
 ````
+
+## Exact match
+High confidence search. Returns a single persons matching search criteria or no results.
+***
+```
+GET /pdiscover.v1/psk/seek/person/exactmatch?[search request parameters]&access_token=[partner's access token]
+```
+All data transfers conform to **HTTP/1.1**, and all endpoints require **HTTPS**. The request parameters and response format is the same as for multi-match search request above.
 
 
 

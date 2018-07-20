@@ -72,12 +72,13 @@ The response contains the list of persons formatted using JSON.
 
 | Field name | Description |
 |---|---|
+| `requestId` | Unique generated request id. |
 | `criteria` | The original seek person criteria. |
 | `data` | The array of found profiles. |
 
 Requesting all available datapoints:
 
-https://papi.mylife.com/pdiscover.v1/psk/seek/person?pid=A&spid=B&fields=firstName,lastName,fullName,age,birthday,thumbnail,location,zip,score,negativeEntries,seenByCount,exposingSitesCount,kids,reviewCount&firstName=jeff&lastName=tinsley&age=44&location=los+angeles,+ca&access_token=49021e26-44db-43cd-a6ba-7b33e313f217
+https://papi.mylife.com/pdiscover.v1/psk/seek/person?pid=A&spid=B&fields=firstName,lastName,fullName,age,birthday,thumbnail,location,zip,score,negativeEntries,seenByCount,exposingSitesCount,kids,reviewCount&firstName=jeff&lastName=tinsley&age=44&location=los+angeles,+ca&access_token=9d9c099e-d12b-4376-9b63-f04680993e7f
 
 
 Response:

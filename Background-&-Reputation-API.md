@@ -83,7 +83,6 @@ https://papi.mylife.com/pdiscover.v1/psk/seek/person?pid=A&spid=B&fields=firstNa
 
 Response:
 ````
-ormatted JSON Data
 {  
    "criteria":{  
       "firstName":"jeff",

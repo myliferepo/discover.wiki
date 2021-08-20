@@ -6,11 +6,11 @@ Currently MyLife.com APIs support AES-256-CBC with PKCS padding
 
 ## Examples
 ### Javascript
-The JS/HTML sample uses a crypto-js library (found [here](https://github.com/brix/crypto-js)) everything else needed is contained within the page.
+The JS/HTML sample uses a crypto-js library (found [here](https://github.com/brix/crypto-js)) everything else needed is contained within the HTML file.
 
 Steps to use
 1. Download the HTML crypto test page [here](https://github.com/myliferepo/discover/blob/master/cryptoJsTest.html)
-2. Install crypto-js library using bower: `bower install crypto-js` or directly from [GitHub](https://github.com/brix/crypto-js)
+2. Download crypto-js library to you computer using bower `bower install crypto-js` or directly from [GitHub](https://github.com/brix/crypto-js)
 3. Open cryptoJsTest.html on a text editor and change `<path_to_cryptojs>/crypto-js/` to the actual location of the crypto-js library from step 2
 4. Open cryptoJsTest.html on a text editor and change `1234567890ABCDEF1234567890ABCDEF1234567890ABCDEF1234567890ABCDEF` for your actual secret key, save the changes
 5. Open cryptoJsTest.html on a web browser
